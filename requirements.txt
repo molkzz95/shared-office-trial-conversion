@@ -1,0 +1,12 @@
+pandas>=3.0
+numpy>=2.0
+matplotlib>=3.9
+seaborn>=0.13
+pyarrow>=15.0
+scipy>=1.13
+statsmodels>=0.14
+scikit-learn>=1.5
+xgboost>=2.0
+lightgbm>=4.0
+optuna>=4.0
+jupyter
